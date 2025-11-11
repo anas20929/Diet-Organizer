@@ -41,7 +41,7 @@ const dietPlanSchema = {
   };
 
 export const generateDietPlan = async (userData: UserData): Promise<DietPlan> => {
-    const ai = new GoogleGenAI({ apiKey: process.env.API_KEY as string });
+    const ai = new GoogleGenAI({ apiKey: "AIzaSyCNsb-E2Di9-I2LetsYF6gy5DH1yPOb0TY" });
 
     const prompt = `
         You are an expert nutritionist and diet planner. Your task is to create a personalized, healthy, and balanced 7-day diet plan based on the user's information.
